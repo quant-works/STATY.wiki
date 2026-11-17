@@ -29,12 +29,12 @@ Right-click on the folder `staty` and select `New Terminal at Folder`. Then, cop
 
 **3. Start the App:**  
 **First-time launch:**<br>
->a) Double-click `run_staty.exe` to open the terminal.<br>
->b) Once the terminal finishes loading, close it.<br>
->c) Double-click `run_staty.exe` a second time. The app will open in your default web browser, though it may take a moment to load.
+> a) Double-click `run_staty.exe` to open the terminal.<br>
+> b) Once the terminal finishes loading, close it.<br>
+> c) Double-click `run_staty.exe` a second time. The app will open in your default web browser, though it may take a moment to load.
 
 **Every other time:**<br>
->Just double-click `run_staty.exe` once. This will open a terminal window of STATY and the app will open directly in your default web browser.
+> Just double-click `run_staty.exe` once. This will open a terminal window of STATY and the app will open directly in your default web browser.
 
 
 # Using STATY
